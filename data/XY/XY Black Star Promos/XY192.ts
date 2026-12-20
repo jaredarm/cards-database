@@ -8,7 +8,7 @@ const card: Card = {
 		fr: "Mew"
 	},
 
-	illustrator: "Kouki Saitou",
+	illustrator: "Saya Tsuruta",
 	rarity: "Promo",
 	category: "Pokemon",
 	set: Set,
